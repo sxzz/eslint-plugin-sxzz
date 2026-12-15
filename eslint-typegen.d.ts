@@ -23,7 +23,11 @@ export interface RuleOptions {
 
 /* ======= Declarations ======= */
 // ----- sxzz/require-package-field -----
-type SxzzRequirePackageField = []|[{
-  fields?: string[]
-  [k: string]: unknown | undefined
-}]
+type SxzzRequirePackageField =
+  | []
+  | [
+      {
+        fields?: string[]
+        [k: string]: unknown | undefined
+      },
+    ]
