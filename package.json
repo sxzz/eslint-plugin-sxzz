@@ -33,7 +33,7 @@
   "devEngines": {
     "packageManager": {
       "name": "pnpm",
-      "version": "12.29.0",
+      "version": "12.31.0",
       "onFail": "download"
     }
   },
@@ -61,10 +61,10 @@
     "eslint-typegen": "^2.3.2",
     "eslint-vitest-rule-tester": "^3.2.0",
     "jsonc-eslint-parser": "^3.3.2",
-    "oxfmt": "^0.83.0",
+    "oxfmt": "^0.84.0",
     "tsdown": "^0.23.10",
     "tsdown-preset-sxzz": "^0.7.1",
-    "tsrs": "7.1.0-rc.4",
+    "tsrs": "7.1.0",
     "typescript": "^6.0.3",
     "vitest": "^5.1.2"
   }
